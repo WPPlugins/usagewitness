@@ -1,0 +1,290 @@
+# Copyright (C) 2026 ClaudyRetz
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: UsageWitness - What Really Runs on Your Site 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/usagewitness\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-31T12:23:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: usagewitness\n"
+
+#. Plugin Name of the plugin
+#: usagewitness.php
+msgid "UsageWitness - What Really Runs on Your Site"
+msgstr ""
+
+#. Description of the plugin
+#: usagewitness.php
+msgid "Watches the site at work and notes, plugin by plugin, what really acts: hooks, shortcodes, blocks, loaded files, admin screens, scheduled tasks, background calls. Nothing leaves the site."
+msgstr ""
+
+#. Author of the plugin
+#: usagewitness.php
+msgid "ClaudyRetz"
+msgstr ""
+
+#: includes/rapport.php:35
+#: includes/rapport.php:320
+#: includes/rapport.php:329
+msgid "UsageWitness"
+msgstr ""
+
+#: includes/rapport.php:44
+msgid "Hooks"
+msgstr ""
+
+#: includes/rapport.php:45
+msgid "Admin screen"
+msgstr ""
+
+#: includes/rapport.php:46
+msgid "Scheduled task"
+msgstr ""
+
+#: includes/rapport.php:47
+msgid "AJAX"
+msgstr ""
+
+#: includes/rapport.php:48
+msgid "REST"
+msgstr ""
+
+#: includes/rapport.php:49
+msgid "Shortcode"
+msgstr ""
+
+#: includes/rapport.php:50
+msgid "Block"
+msgstr ""
+
+#: includes/rapport.php:51
+msgid "Page"
+msgstr ""
+
+#: includes/rapport.php:52
+msgid "Loaded file"
+msgstr ""
+
+#: includes/rapport.php:53
+msgid "Writes in the page"
+msgstr ""
+
+#: includes/rapport.php:54
+msgid "Watches logins"
+msgstr ""
+
+#: includes/rapport.php:63
+msgid "The plugin has a function hooked to an action that WordPress, the theme or another plugin fired. This proves it takes part, not that it is useful."
+msgstr ""
+
+#: includes/rapport.php:64
+msgid "An admin page of the plugin was opened."
+msgstr ""
+
+#: includes/rapport.php:65
+msgid "A scheduled task of the plugin ran in the background."
+msgstr ""
+
+#: includes/rapport.php:66
+msgid "The plugin answered an AJAX call, a request made in the background by a page."
+msgstr ""
+
+#: includes/rapport.php:67
+msgid "The plugin answered a call to the WordPress REST API."
+msgstr ""
+
+#: includes/rapport.php:68
+msgid "A shortcode of the plugin was displayed in some content."
+msgstr ""
+
+#: includes/rapport.php:69
+msgid "A block of the plugin was displayed in some content."
+msgstr ""
+
+#: includes/rapport.php:70
+msgid "Public page where a shortcode or a block of the plugin was displayed."
+msgstr ""
+
+#: includes/rapport.php:71
+msgid "A JavaScript or CSS file of the plugin was loaded in the page. In the admin, this only proves it takes part."
+msgstr ""
+
+#: includes/rapport.php:72
+msgid "A function of the plugin wrote something in the page header or footer (a tracking script, a tag, a menu...)."
+msgstr ""
+
+#: includes/rapport.php:73
+msgid "The plugin took part in checking a login (credentials, attempts)."
+msgstr ""
+
+#: includes/rapport.php:82
+msgid "public pages"
+msgstr ""
+
+#: includes/rapport.php:83
+msgid "admin"
+msgstr ""
+
+#: includes/rapport.php:84
+msgid "login"
+msgstr ""
+
+#: includes/rapport.php:85
+msgid "AJAX calls"
+msgstr ""
+
+#: includes/rapport.php:86
+msgid "REST calls"
+msgstr ""
+
+#: includes/rapport.php:87
+msgid "scheduled tasks"
+msgstr ""
+
+#. translators: 1: context (public pages, admin...), 2: days with a signal, 3: days observed.
+#: includes/rapport.php:267
+#, php-format
+msgid "%1$s %2$d day out of %3$d"
+msgid_plural "%1$s %2$d days out of %3$d"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/rapport.php:286
+msgid "Deactivated"
+msgstr ""
+
+#: includes/rapport.php:286
+msgid "Not observed: it does not run."
+msgstr ""
+
+#: includes/rapport.php:289
+msgid "Waiting"
+msgstr ""
+
+#: includes/rapport.php:289
+msgid "Not enough observation yet."
+msgstr ""
+
+#. translators: %d: number of days observed.
+#: includes/rapport.php:293
+#, php-format
+msgid "No signal in %d day."
+msgid_plural "No signal in %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/rapport.php:294
+msgid "Silent"
+msgstr ""
+
+#: includes/rapport.php:294
+msgid "It may also act while it loads, before the witness can see it, or on an event that did not happen."
+msgstr ""
+
+#. translators: %s: date of the last signal.
+#: includes/rapport.php:297
+#, php-format
+msgid "Last signal on %s."
+msgstr ""
+
+#. translators: 1: days with a signal, 2: days observed.
+#: includes/rapport.php:300
+#, php-format
+msgid "Only hooks or files loaded in the admin, %1$d day out of %2$d: it is seen taking part, not being useful."
+msgid_plural "Only hooks or files loaded in the admin, %1$d days out of %2$d: it is seen taking part, not being useful."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/rapport.php:301
+#: includes/rapport.php:309
+msgid "Discreet"
+msgstr ""
+
+#. translators: %s: list such as "admin 8 days out of 8, public pages 3 days out of 19".
+#: includes/rapport.php:305
+#, php-format
+msgid "Strong signals: %s."
+msgstr ""
+
+#: includes/rapport.php:307
+msgid "Active"
+msgstr ""
+
+#: includes/rapport.php:322
+msgid "The database table of the plugin could not be created, so nothing is counted yet. A new attempt is made every hour."
+msgstr ""
+
+#: includes/rapport.php:335
+msgid "Export the counters (CSV)"
+msgstr ""
+
+#: includes/rapport.php:336
+msgid "Known limit: what a plugin does while it loads, before WordPress fires its first hooks, stays out of sight (a firewall or a country blocker, for example). The report never says \"remove\": it says what it saw, and over how long."
+msgstr ""
+
+#. translators: 1: date and time, 2: error message.
+#: includes/rapport.php:348
+#, php-format
+msgid "Last error of the witness (%1$s): %2$s"
+msgstr ""
+
+#: includes/rapport.php:352
+msgid "Row limit reached: collection is paused until the oldest days are erased."
+msgstr ""
+
+#: includes/rapport.php:361
+msgid "No request observed yet. Come back in a few days."
+msgstr ""
+
+#. translators: 1: first day, 2: number of days, 3: requests per context.
+#: includes/rapport.php:369
+#, php-format
+msgid "Watching since %1$s: %2$d day, requests observed: %3$s."
+msgid_plural "Watching since %1$s: %2$d days, requests observed: %3$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/rapport.php:372
+msgid "No login page observed: a plugin that only acts at login cannot be judged yet."
+msgstr ""
+
+#: includes/rapport.php:383
+msgid "Plugin"
+msgstr ""
+
+#: includes/rapport.php:383
+msgid "Verdict"
+msgstr ""
+
+#: includes/rapport.php:383
+msgid "What the witness saw"
+msgstr ""
+
+#: includes/rapport.php:383
+msgid "Contexts"
+msgstr ""
+
+#. translators: %d: number of detail lines.
+#: includes/rapport.php:418
+#, php-format
+msgid "Show details (%d)"
+msgstr ""
+
+#: includes/rapport.php:421
+msgid "other pages"
+msgstr ""
+
+#: includes/rapport.php:434
+msgid "Access denied."
+msgstr ""
+
+#: includes/rapport.php:438
+#: includes/rapport.php:450
+msgid "Export failed."
+msgstr ""
